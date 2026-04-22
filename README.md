@@ -1,36 +1,71 @@
-# SkillWarriorz: Case Study & Product Architecture
+# SkillWarriorz: Product Architecture & Technical Case Study
 
-**Live Link:** [https://skillwarriorz.com/](https://skillwarriorz.com/)
+**Live Product:** [https://skillwarriorz.com/](https://skillwarriorz.com/)
 
-> **Note on Source Code:** This repository contains the architecture, decision logs, and product specifications for SkillWarriorz. The production source code is private due to client confidentiality and proprietary business logic. This case study serves as a public-safe technical audit of the product.
-
-## 🚀 The Flagship Project
-SkillWarriorz is a comprehensive learning-and-earning ecosystem designed to bridge the gap between skill acquisition and marketplace opportunity. As the **Lead Product Builder**, I handled the end-to-end delivery of the public-facing platform, turning a complex multi-offer business model into a high-conversion digital surface.
-
-## 🛠️ The Stack
-- **Framework:** Next.js (App Router)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS (Modern responsive patterns)
-- **Deployment:** Vercel (Optimized for Edge delivery)
-- **Integrations:** Formspree (Lead Capture), Custom Analytics
-
-## 🏗️ Architecture Summary
-I structured the platform into four distinct logic layers to ensure a coherent user journey:
-
-1. **The Acquisition Layer:** Optimized landing page architecture with a focus on "above-the-fold" value proposition and SEO-ready metadata.
-2. **The Offer Layer:** A scalable pricing and course catalog system representing 25+ skill tracks and 6+ high-value bundles.
-3. **The Trust Layer:** Integrated social proof, 1,200+ marketplace project counters, and community rating metrics (9.3/10) to drive credibility.
-4. **The Conversion Layer:** A streamlined early-access capture system designed to build a qualified waitlist before the full platform rollout.
-
-## 🧠 Key Engineering Decisions
-- **Performance First:** Implemented aggressive image optimization and code-splitting, resulting in near-perfect Lighthouse scores.
-- **Responsive Systems:** Built a custom-designed grid system that handles complex pricing comparisons gracefully across mobile and desktop.
-- **Product-Safe Proof:** Developed a documentation-first approach to showcase technical depth for private builds.
-
-## 📊 Outcomes & Evidence
-- **Live Launch:** Successfully deployed a pre-launch funnel that packages education, community, and marketplace offers.
-- **Technical Rigor:** Verified SEO optimization and accessibility compliance.
-- **Product Scale:** Supporting an ecosystem of 1,200+ projects and 25+ distinct learning paths.
+> **🔒 Note on Source Code:** The production repository for SkillWarriorz is private due to client confidentiality and proprietary business logic. This repository serves as a **Technical Proof Pack**, documenting the architecture, system design, and engineering decisions behind the live product.
 
 ---
-*For interview inquiries or a deep dive into specific architecture patterns used in this project, contact Ashwani at akstartup64@gmail.com.*
+
+## 🚀 The Flagship Project
+SkillWarriorz is a comprehensive learning-and-earning ecosystem designed to bridge the gap between skill acquisition and marketplace opportunity. As the **Lead Product Builder**, I handled the end-to-end delivery of the public-facing platform, turning a complex multi-offer business model into a high-performance digital funnel.
+
+## 🏗️ System Breakdown
+
+### The Problem
+Traditional ed-tech landing pages often struggle to communicate complex ecosystems (courses + community + marketplace) without overwhelming the user or sacrificing site performance.
+
+### The Solution
+I engineered a multi-layered launch surface that prioritizes **information hierarchy** and **conversion logic**. By categorizing the user journey into distinct logical layers, the platform communicates massive value while maintaining sub-second load times.
+
+### Architecture Summary
+1.  **Acquisition Layer:** High-performance landing page designed for SEO and immediate value clarity.
+2.  **Offer Layer:** A scalable pricing and catalog system for 25+ skill tracks and 6+ high-value bundles.
+3.  **Trust Layer:** Integrated social proof and marketplace project counters (1,200+ projects) to build credibility.
+4.  **Conversion Layer:** Optimized lead capture system for qualified early-access interest.
+
+## 🛠️ Technical Stack
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Deployment:** Vercel (Edge delivery)
+- **Integrations:** Formspree, Custom Analytics
+
+---
+
+## 📸 Visual Evidence
+
+### 1. Hero & Value Prop
+![Homepage Screenshot](./screenshots/homepage.png)
+*Proves: Ability to craft clear value propositions and high-end, responsive UI.*
+
+### 2. Service & Skill Tracks
+![Features Screenshot](./screenshots/features.png)
+*Proves: Information architecture mastery and complex data presentation.*
+
+### 3. Interactive UI Components
+![UI Components Screenshot](./screenshots/ui-components.png)
+*Proves: Frontend logic implementation and modular component design.*
+
+### 4. Marketplace & Trust Signals
+![Sections Screenshot](./screenshots/sections.png)
+*Proves: Integration of social proof and project-scale visualization.*
+
+### 5. Mobile Optimization
+![Mobile Screenshot](./screenshots/mobile.png)
+*Proves: Modern CSS mastery and touch-first responsive engineering.*
+
+### 6. Branding & Authority
+![Branding Screenshot](./screenshots/branding.png)
+*Proves: Consistency in brand execution and social proof integration.*
+
+---
+
+## 📄 Case Study Index
+- [Architecture Deep Dive](./ARCHITECTURE.md)
+- [Feature Specifications](./FEATURES.md)
+- [The Build Process](./BUILD_PROCESS.md)
+- [Interview Stories](./INTERVIEW_STORIES.md)
+- [Comprehensive Case Study](./CASE_STUDY.md)
+
+---
+*For technical inquiries or a deep dive into specific architecture patterns, contact Ashwani at akstartup64@gmail.com.*
